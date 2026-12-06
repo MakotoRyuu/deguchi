@@ -11,3 +11,6 @@ Icon?
 .fseventsd/
 .TemporaryItems/
 .DocumentRevisions-V100/
+
+# auto script
+add.py
