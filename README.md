@@ -24,16 +24,21 @@ deguchi/
 │   │   ├── ep6.png
 │   │   ├── ep13.png
 │   │   ├── ...
-│   │   └── ep95.png
+│   │   ├── ep95.png
+│   │   ├── ...
+│   │   └── ep118.png
 │   ├── N3/
 │   │   ├── ep1.png
+│   │   └── ep3.png
 │   ├── N2/  （暂无文件）
 │   ├── N1/  （暂无文件）
 │   ├── 日本語の質問Ｑ＆Ａ/
 │   ├── 日本語一問一答/
 │   └── 日语结构解密/
+│       └── 复数变化.png
 ├── .gitignore
 ├── add.py
+├── addWithoutPush.py
 ├── LICENSE
 └── README.md
 ```
